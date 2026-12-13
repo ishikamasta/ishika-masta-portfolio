@@ -3,12 +3,32 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ishika Masta — Social Media Strategist</title>
-<meta name="description" content="Ishika Masta — Social Media Strategist in Noida. YouTube growth, content strategy, podcast production. 1.89M+ monthly views, 140K+ watch hours." />
+<title>Ishika Masta — Social Media Manager &amp; Content Creator</title>
+<meta name="description" content="Ishika Masta — Social Media Manager & Content Creator in Noida, currently at Wish Geeks Techserve. YouTube growth, content creation, podcast production. 1.89M+ monthly views, 140K+ watch hours." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css?v=9" />
+<style>
+  /* content creator section */
+  #creator { --accent: var(--blue-deep); background: #e3ecff; }
+  .creator-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; margin-top: 3rem; }
+  .creator-card { background: var(--card); border: 1.5px solid rgba(27,20,9,0.9); border-radius: 22px; overflow: hidden; transition: transform 0.35s ease, box-shadow 0.35s ease; }
+  .creator-card:hover { transform: translate(-3px,-3px); box-shadow: 8px 8px 0 rgba(27,20,9,0.9); }
+  .video-slot { aspect-ratio: 9/12; max-height: 340px; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.8rem; border-bottom: 1.5px solid rgba(27,20,9,0.9); text-align: center; padding: 1.5rem; }
+  .video-slot .play { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; background: #fff; box-shadow: 3px 3px 0 var(--ink); }
+  .video-slot span { font-family: "Caveat", cursive; font-size: 1.35rem; font-weight: 700; }
+  .creator-card:nth-child(1) .video-slot { background: linear-gradient(160deg, #ffe45c, #ffb35c); }
+  .creator-card:nth-child(2) .video-slot { background: linear-gradient(160deg, #ff9ecb, #ff5da2); }
+  .creator-card:nth-child(3) .video-slot { background: linear-gradient(160deg, #7ef0dd, #2dd4bf); }
+  .creator-card:nth-child(4) .video-slot { background: linear-gradient(160deg, #c4b5fd, #8b5cf6); }
+  .creator-meta { padding: 1.4rem 1.6rem 1.7rem; }
+  .creator-meta .case-kicker { margin: 0; }
+  .creator-meta h3 { font-size: 1.45rem; font-weight: 700; margin-top: 0.45rem; }
+  .creator-meta p { color: var(--muted); margin-top: 0.5rem; line-height: 1.65; font-size: 0.95rem; }
+  .t-item:nth-child(5)::before { border-color: var(--blue-deep); }
+  .svc:nth-child(7) { --sc: var(--blue-deep); }
+</style>
 </head>
 <body>
 
@@ -21,7 +41,7 @@
 <div class="preloader" id="preloader" aria-hidden="true">
   <div class="preloader-inner">
     <div class="pre-name" id="preName">ISHIKA&nbsp;MASTA</div>
-    <div class="pre-sub">social media strategist</div>
+    <div class="pre-sub">social media manager &amp; content creator</div>
   </div>
 </div>
 
@@ -33,6 +53,7 @@
     <a href="#proof">Proof</a>
     <a href="#work">Work</a>
     <a href="#clients">Clients</a>
+    <a href="#creator">Creator</a>
     <a href="#journey">Journey</a>
     <a href="#services">Services</a>
   </nav>
@@ -48,22 +69,22 @@
     <svg class="doodle d-squig" viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12 C 20 2, 40 22, 60 12 S 100 2, 118 12" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round"/></svg>
     <span class="sticker sticker-float">certified retention nerd</span>
     <div class="hero-inner">
-      <p class="hero-kicker" data-hero>Social Media Strategist · Noida, India</p>
+      <p class="hero-kicker" data-hero>Social Media Manager &amp; Content Creator · Noida, India</p>
       <h1 class="hero-title">
         <span class="line" data-hero><span class="hero-name">Ishika Masta</span></span>
         <span class="line" data-hero><span>Content that</span></span>
         <span class="line" data-hero><span class="italic accent circle-scribble">moves</span> <span class="grad">numbers.</span></span>
       </h1>
       <p class="hero-sub" data-hero>
-        I run YouTube channels and social accounts end-to-end:
-        strategy, content, SEO, analytics. 6+ clients at once, zero missed deadlines.
+        Social Media Manager at <strong>Wish Geeks Techserve</strong> since October 2026 — and a content creator on camera and behind it.
+        I run YouTube channels and social accounts end-to-end: strategy, content, SEO, analytics.
       </p>
       <div class="hero-cta" data-hero>
         <a class="btn magnetic" href="#work"><span>See the proof</span></a>
         <a class="btn btn-ghost magnetic" href="#contact"><span>Let's talk</span></a>
       </div>
       <div class="hero-tags" data-hero>
-        <span>YouTube Growth</span><span>Content Strategy</span><span>Podcast Production</span><span>Reels &amp; Shorts</span><span>Client Coordination</span><span>Content Creation</span><span>Fanpage Management</span><span>Social Media Management</span><span>Twitter &amp; Meta Business Suite</span><span>In-house YouTube &amp; Social</span>
+        <span>YouTube Growth</span><span>Content Strategy</span><span>Podcast Production</span><span>Reels &amp; Shorts</span><span>Client Coordination</span><span>Content Creation</span><span>On-Camera Anchoring</span><span>Fanpage Management</span><span>Social Media Management</span><span>Twitter &amp; Meta Business Suite</span><span>In-house YouTube &amp; Social</span>
       </div>
     </div>
     <div class="scroll-hint" aria-hidden="true"><span></span></div>
@@ -310,14 +331,65 @@
     </div>
   </section>
 
+
+  <!-- Content Creator -->
+  <section class="section" id="creator">
+    <div class="wrap">
+      <p class="kicker reveal">Content Creator</p>
+      <h2 class="h2 reveal">Also on camera, <em>also creating.</em></h2>
+      <p class="lede reveal">Manager by title, creator by instinct. From anchoring news segments to hook-first reels, I have created content inside every organisation I have worked with — here is where it lives.</p>
+      <div class="creator-grid">
+        <article class="creator-card reveal">
+          <div class="video-slot"><div class="play">▶</div><span>videos coming soon</span></div>
+          <div class="creator-meta">
+            <p class="case-kicker">Currently creating</p>
+            <h3>Wish Geeks Techserve</h3>
+            <p>Creating reels and social content for in-house brands — Dogu Friend, a pre-launch pet-services app, and Nakshatram, an astrology app — from hook-first Hinglish promos to devotional reels.</p>
+          </div>
+        </article>
+        <article class="creator-card reveal">
+          <div class="video-slot"><div class="play">▶</div><span>videos coming soon</span></div>
+          <div class="creator-meta">
+            <p class="case-kicker">On-camera anchoring</p>
+            <h3>Bharat Update</h3>
+            <p>Anchored on camera and ran the full solo pipeline — topic research to shoot, edit and upload — for a digital news channel.</p>
+          </div>
+        </article>
+        <article class="creator-card reveal">
+          <div class="video-slot"><div class="play">▶</div><span>videos coming soon</span></div>
+          <div class="creator-meta">
+            <p class="case-kicker">Anchoring &amp; explainers</p>
+            <h3>WE YUVA</h3>
+            <p>Anchored on-camera segments and created long-form explainers and short-form content while growing the channel 2K → 10K+ subscribers.</p>
+          </div>
+        </article>
+        <article class="creator-card reveal">
+          <div class="video-slot"><div class="play">▶</div><span>videos coming soon</span></div>
+          <div class="creator-meta">
+            <p class="case-kicker">Reels &amp; podcast clips</p>
+            <h3>Growvento</h3>
+            <p>Created and produced podcast reels and Shorts end-to-end — editing, thumbnails, SEO — including a reel that crossed 1.1M views in 10 days.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <div class="zigzag flip" aria-hidden="true"></div>
 
   <!-- Journey -->
   <section class="section" id="journey">
     <div class="wrap">
       <p class="kicker reveal">The journey</p>
-      <h2 class="h2 reveal">Two years, <em>four battlegrounds.</em></h2>
+      <h2 class="h2 reveal">Two years, <em>five battlegrounds.</em></h2>
       <div class="timeline">
+        <article class="t-item reveal">
+          <div class="t-date">Oct 2026 – Present</div>
+          <div class="t-card">
+            <h3>Social Media Manager — Wish Geeks Techserve <span class="t-note">current role</span></h3>
+            <p>Joined in October 2026 as Social Media Manager. Handling social media and creating content for in-house brands, including Dogu Friend, a pre-launch pet-services app for Noida and Greater Noida, and Nakshatram, an astrology app — strategy, reels, influencer research and launch groundwork.</p>
+          </div>
+        </article>
         <article class="t-item reveal">
           <div class="t-date">Jul 2026 – Sep 2026</div>
           <div class="t-card">
@@ -355,7 +427,7 @@
   <section class="section" id="services">
     <div class="wrap">
       <p class="kicker reveal">What I do</p>
-      <h2 class="h2 reveal">One strategist, <em>full stack.</em></h2>
+      <h2 class="h2 reveal">Manager by title, <em>creator by instinct.</em></h2>
       <div class="services">
         <div class="svc reveal"><span class="svc-n">01</span><h3>Social Media Management</h3><p>Calendars, publishing, community and reporting across Instagram, Facebook, LinkedIn and YouTube.</p></div>
         <div class="svc reveal"><span class="svc-n">02</span><h3>YouTube Growth &amp; SEO</h3><p>Titles, thumbnails, tags and retention-driven programming that compounds views and watch time.</p></div>
@@ -363,6 +435,7 @@
         <div class="svc reveal"><span class="svc-n">04</span><h3>Podcast Production</h3><p>End-to-end: editing, thumbnails, SEO and daily publishing calendars that keep shows consistent.</p></div>
         <div class="svc reveal"><span class="svc-n">05</span><h3>Reels &amp; Shorts</h3><p>Hook-first short-form cut for virality — 1.1M views in 10 days is the benchmark, not the dream.</p></div>
         <div class="svc reveal"><span class="svc-n">06</span><h3>Client &amp; Team Leadership</h3><p>Direct client coordination, approvals, reporting and team workflow — I own outcomes, not tasks.</p></div>
+        <div class="svc reveal"><span class="svc-n">07</span><h3>Content Creation &amp; On-Camera</h3><p>Anchoring, explainers and hook-first reels — creating content in front of the camera and behind it, for every organisation I work with.</p></div>
       </div>
       <div class="tools reveal">
         <span>Premiere Pro</span><span>Canva</span><span>Meta Business Suite</span><span>YouTube Studio</span><span>Google Analytics</span><span>VN / InShot</span><span>AI research tools</span><span>MS Office</span>
@@ -397,7 +470,7 @@
     <div class="wrap">
       <p class="kicker reveal">Contact</p>
       <h2 class="h2 giant reveal">Let's make your<br /><em>numbers move.</em></h2>
-      <p class="lede reveal">Open to full-time Social Media Strategist / Manager and Content Strategist roles in Noida, Greater Noida West, Ghaziabad and Delhi.</p>
+      <p class="lede reveal">Currently Social Media Manager &amp; Content Creator at Wish Geeks Techserve, Noida. Open to Social Media Manager and Content Creator opportunities in Noida, Greater Noida West, Ghaziabad and Delhi.</p>
       <div class="contact-row reveal">
         <a class="btn magnetic" href="mailto:ishikamasta@gmail.com"><span>ishikamasta@gmail.com</span></a>
         <a class="btn btn-ghost magnetic" href="https://wa.me/917027755721" target="_blank" rel="noopener"><span>+91 70277 55721</span></a>
