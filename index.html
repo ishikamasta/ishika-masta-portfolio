@@ -28,6 +28,10 @@
   .creator-meta p { color: var(--muted); margin-top: 0.5rem; line-height: 1.65; font-size: 0.95rem; }
   .t-item:nth-child(5)::before { border-color: var(--blue-deep); }
   .svc:nth-child(7) { --sc: var(--blue-deep); }
+  .creator-card-wide { grid-column: span 2; }
+  .reel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1.5px solid rgba(27,20,9,0.9); background: #fff; }
+  .reel-grid iframe { width: 100%; height: 460px; border: 0; display: block; }
+  @media (max-width: 860px) { .creator-card-wide { grid-column: span 1; } .reel-grid { grid-template-columns: 1fr; } .reel-grid iframe { height: 560px; } }
 </style>
 </head>
 <body>
@@ -347,12 +351,17 @@
             <p>Creating reels and social content for in-house brands — Dogu Friend, a pre-launch pet-services app, and Nakshatram, an astrology app — from hook-first Hinglish promos to devotional reels.</p>
           </div>
         </article>
-        <article class="creator-card reveal">
-          <div class="video-slot"><div class="play">▶</div><span>videos coming soon</span></div>
+        <article class="creator-card creator-card-wide reveal">
+          <div class="reel-grid">
+            <iframe src="https://www.instagram.com/reel/DU7pxOtEpWC/embed/" title="Rajpal Yadav reel — Bharat Update" loading="lazy" allowfullscreen></iframe>
+            <iframe src="https://www.instagram.com/reel/DU-jlsqjokE/embed/" title="Bharat Update reel" loading="lazy" allowfullscreen></iframe>
+            <iframe src="https://www.instagram.com/reel/DU-b3TUj53A/embed/" title="Bharat Update reel" loading="lazy" allowfullscreen></iframe>
+            <iframe src="https://www.instagram.com/reel/DU41Ov8k1lH/embed/" title="Bharat Update reel" loading="lazy" allowfullscreen></iframe>
+          </div>
           <div class="creator-meta">
-            <p class="case-kicker">On-camera anchoring</p>
+            <p class="case-kicker">On-camera anchoring · Dec 2025 – Apr 2026</p>
             <h3>Bharat Update</h3>
-            <p>Anchored on camera and ran the full solo pipeline — topic research to shoot, edit and upload — for a digital news channel.</p>
+            <p>Anchored on camera and ran the full solo pipeline — topic research to shoot, edit and upload — for a digital news channel. Top reel crossed 850+ likes on @bharat_updatenews.</p>
           </div>
         </article>
         <article class="creator-card reveal">
